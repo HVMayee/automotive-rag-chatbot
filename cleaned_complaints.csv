@@ -1,0 +1,41 @@
+complaint_id,make,model,year,component,complaint_description,search_text
+101,Ford,F-150,2020,Electrical,Battery drains overnight and vehicle does not start,"Complaint ID: 101
+Vehicle: 2020 Ford F-150
+Component: Electrical
+Complaint: Battery drains overnight and vehicle does not start"
+102,Toyota,Camry,2021,Brakes,Brake pedal feels soft while driving,"Complaint ID: 102
+Vehicle: 2021 Toyota Camry
+Component: Brakes
+Complaint: Brake pedal feels soft while driving"
+103,Hyundai,Tucson,2022,Infotainment,Touchscreen freezes randomly,"Complaint ID: 103
+Vehicle: 2022 Hyundai Tucson
+Component: Infotainment
+Complaint: Touchscreen freezes randomly"
+104,Ford,F-150,2020,Electrical,12V battery warning appears on dashboard,"Complaint ID: 104
+Vehicle: 2020 Ford F-150
+Component: Electrical
+Complaint: 12V battery warning appears on dashboard"
+105,Honda,Accord,2019,Transmission,Transmission shifts roughly at low speed,"Complaint ID: 105
+Vehicle: 2019 Honda Accord
+Component: Transmission
+Complaint: Transmission shifts roughly at low speed"
+106,Toyota,Camry,2021,Electrical,Vehicle does not start after being parked overnight,"Complaint ID: 106
+Vehicle: 2021 Toyota Camry
+Component: Electrical
+Complaint: Vehicle does not start after being parked overnight"
+107,Hyundai,Tucson,2022,Brakes,Brake noise is heard at low speed,"Complaint ID: 107
+Vehicle: 2022 Hyundai Tucson
+Component: Brakes
+Complaint: Brake noise is heard at low speed"
+108,Ford,Explorer,2021,Engine,Engine warning light appears while driving,"Complaint ID: 108
+Vehicle: 2021 Ford Explorer
+Component: Engine
+Complaint: Engine warning light appears while driving"
+109,Honda,Civic,2020,Steering,Steering wheel vibrates at highway speed,"Complaint ID: 109
+Vehicle: 2020 Honda Civic
+Component: Steering
+Complaint: Steering wheel vibrates at highway speed"
+110,Jeep,Compass,2021,Electrical,Infotainment system restarts while driving,"Complaint ID: 110
+Vehicle: 2021 Jeep Compass
+Component: Electrical
+Complaint: Infotainment system restarts while driving"

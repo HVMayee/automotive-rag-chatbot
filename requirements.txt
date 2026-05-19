@@ -1,0 +1,9 @@
+streamlit
+pandas
+chromadb
+langchain
+langchain-community
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+protobuf==3.20.3

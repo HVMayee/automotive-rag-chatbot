@@ -1,0 +1,11 @@
+﻿complaint_id,make,model,year,component,complaint_description
+101,Ford,F-150,2020,Electrical,Battery drains overnight and vehicle does not start
+102,Toyota,Camry,2021,Brakes,Brake pedal feels soft while driving
+103,Hyundai,Tucson,2022,Infotainment,Touchscreen freezes randomly
+104,Ford,F-150,2020,Electrical,12V battery warning appears on dashboard
+105,Honda,Accord,2019,Transmission,Transmission shifts roughly at low speed
+106,Toyota,Camry,2021,Electrical,Vehicle does not start after being parked overnight
+107,Hyundai,Tucson,2022,Brakes,Brake noise is heard at low speed
+108,Ford,Explorer,2021,Engine,Engine warning light appears while driving
+109,Honda,Civic,2020,Steering,Steering wheel vibrates at highway speed
+110,Jeep,Compass,2021,Electrical,Infotainment system restarts while driving
